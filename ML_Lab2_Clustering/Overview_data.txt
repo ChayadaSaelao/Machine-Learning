@@ -1,0 +1,6 @@
+ECG Heartbeat Categorization Dataset (Kaggle: shayanfazeli/heartbeat)
+- Each row = 1 heartbeat, 187 samples (125 Hz), values scaled 0-1, last column = label.
+- mitbih_train.csv / mitbih_test.csv : 5 classes
+    0 = N Normal, 1 = S Supraventricular, 2 = V Ventricular, 3 = F Fusion, 4 = Q Unknown
+- ptbdb_normal.csv (label 0) / ptbdb_abnormal.csv (label 1) : 2 classes
+Labels are NOT used for clustering; only for evaluation (ARI, NMI, purity).
