@@ -15,6 +15,23 @@
 | Baseline | DummyClassifier ที่ทายคลาสที่พบมากที่สุดเสมอ |
 | ค่า K ที่ทดลอง | 3, 5, 7, 11, 15, 21 เลือกจาก macro F1 ของชุด Validation |
 
+## โครงสร้างโปรเจกต์
+
+```text
+ML_Lab4_KNN/
+|-- KNN_main.py             ## รันทั้งโปรเจกต์
+|-- _code/
+|   |-- prepare_data.py     ## อ่านและแบ่งข้อมูล
+|   |-- train_knn.py        ## ปรับสเกล เลือก K และประเมินผล
+|   `-- plot_results.py     ## ตารางสรุปและกราฟ
+|-- _data/                  ## ไฟล์ CSV (ไม่เก็บใน Git)
+|-- _evaluation/            ## ค่าประเมินและผลการเลือก K
+|-- _plot_result/           ## กราฟ
+|-- _result/                ## ผลทำนายของชุด Test
+|-- requirements.txt
+`-- README.md
+```
+
 ### การแบ่งข้อมูล
 
 | การทดลอง | ไฟล์ | Train | Validation | Test |
@@ -37,23 +54,6 @@
 | MIT-BIH | Q | 4 | จังหวะที่จำแนกไม่ได้หรือกลุ่มอื่น | 1,608 |
 | PTBDB | Normal | 0 | ปกติ | 809 |
 | PTBDB | Abnormal | 1 | ผิดปกติ | 2,100 |
-
-## โครงสร้างโปรเจกต์
-
-```text
-ML_Lab4_KNN/
-|-- KNN_main.py             ## รันทั้งโปรเจกต์
-|-- _code/
-|   |-- prepare_data.py     ## อ่านและแบ่งข้อมูล
-|   |-- train_knn.py        ## ปรับสเกล เลือก K และประเมินผล
-|   `-- plot_results.py     ## ตารางสรุปและกราฟ
-|-- _data/                  ## ไฟล์ CSV (ไม่เก็บใน Git)
-|-- _evaluation/            ## ค่าประเมินและผลการเลือก K
-|-- _plot_result/           ## กราฟ
-|-- _result/                ## ผลทำนายของชุด Test
-|-- requirements.txt
-`-- README.md
-```
 
 ## ผลการจำแนก
 
