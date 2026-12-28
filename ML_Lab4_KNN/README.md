@@ -154,5 +154,7 @@ KNN ที่ K = 3 ได้ Accuracy 97.38% และ macro F1 86.67% บน M
 ## อ้างอิง
 
 [1] Fazeli, S. [ECG Heartbeat Categorization Dataset](https://www.kaggle.com/datasets/shayanfazeli/heartbeat). Kaggle.
+
 [2] Kachuee, M., Fazeli, S., & Sarrafzadeh, M. (2018). [ECG Heartbeat Classification: A Deep Transferable Representation](https://arxiv.org/abs/1805.00794).
+
 [3] PhysioNet: MIT-BIH Arrhythmia Database และ PTB Diagnostic ECG Database
