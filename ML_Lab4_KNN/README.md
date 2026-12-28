@@ -114,24 +114,38 @@ Precision, Recall และ F1 ในตารางรวมเป็นค่�
 
 ![ผลของค่า K](_plot_result/k_comparison.png)
 
-## การติดตั้งและรันบน Windows
+### 1. ตั้งค่าสภาพแวดล้อม
 
-1. ดาวน์โหลดข้อมูลจาก Kaggle แล้ววางไฟล์ CSV ทั้ง 4 ไฟล์ใน `_data/`
-2. เปิด Terminal ที่โฟลเดอร์ `ML_Lab4_KNN` แล้วรัน
+```powershell
+py -3.10 --version
+py -3.10 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+```
+
+### 2. ติดตั้ง packages
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+### 3. ชุดข้อมูล
+
+ดาวน์โหลดจาก [Kaggle](https://www.kaggle.com/datasets/shayanfazeli/heartbeat) แล้วแตก zip วางไฟล์ไว้ที่:
+
+```text
+data_/mitbih_train.csv
+data_/mitbih_test.csv
+data_/ptbdb_normal.csv
+data_/ptbdb_abnormal.csv
+```
+
+### 4. รันโปรเจกต์
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe KNN_main.py
 ```
-
-การรันซ้ำจะเขียนทับไฟล์ผลลัพธ์เดิม
-
-## ข้อจำกัด
-
-- ข้อมูลไม่สมดุล คลาส N มีประมาณ 83% ของชุด Test ใน MIT-BIH จึงควรดู macro F1 และผลรายคลาสประกอบ Accuracy
-- ไฟล์ไม่มีรหัสผู้ป่วย จังหวะของคนเดียวกันอาจอยู่หลายชุด ผลกับผู้ป่วยรายใหม่อาจต่ำกว่านี้
-- เป็นโปรเจกต์เพื่อการเรียน ไม่ใช่เครื่องมือวินิจฉัยโรค
 
 ## สรุป
 
